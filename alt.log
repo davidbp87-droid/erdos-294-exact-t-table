@@ -1,0 +1,13 @@
+t=2 M-1=5 feasible=False status=Infeasible nogoods=0 sec=0.01
+t=3 M-1=14 feasible=False status=Infeasible nogoods=0 sec=0.01
+t=4 M-1=19 feasible=False status=Infeasible nogoods=0 sec=0.00
+t=5 M-1=23 feasible=False status=Infeasible nogoods=0 sec=0.08
+t=6 M-1=27 feasible=False status=Infeasible nogoods=0 sec=0.09
+t=7 M-1=32 feasible=False status=Infeasible nogoods=0 sec=0.01
+t=8 M-1=39 feasible=False status=Infeasible nogoods=0 sec=2.09
+t=9 M-1=47 feasible=False status=Infeasible nogoods=0 sec=2.61
+t=10 M-1=51 feasible=False status=Infeasible nogoods=0 sec=7.19
+t=11 M-1=64 feasible=False status=Infeasible nogoods=0 sec=97.08
+t=12 M-1=64 feasible=False status=Infeasible nogoods=0 sec=19.10
+t=13 M-1=74 feasible=False status=Infeasible nogoods=0 sec=240.77
+t=14 M-1=75 feasible=False status=Infeasible nogoods=0 sec=624.44
